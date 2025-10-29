@@ -1,0 +1,29 @@
+<div class="booking-wrapper">
+  <div class="booking-container">
+    <h2>Book Your Trip</h2>
+
+    <form (ngSubmit)="onSubmit()">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" [(ngModel)]="name" required />
+
+      <label for="persons">No. of Persons:</label>
+      <input type="number" id="persons" name="persons" [(ngModel)]="persons" min="1" required />
+
+      <label for="destination">Choose Destination:</label>
+      <select id="destination" name="destination" [(ngModel)]="destination" required>
+        <option value="">--Select--</option>
+        <option>New York</option>
+        <option>Paris</option>
+        <option>Tokyo</option>
+        <option>Dubai</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div class="confirmation" *ngIf="submitted">
+      <p>Thank you, <strong>{{ name }}</strong>!</p>
+      <p>Your trip to <strong>{{ destination }}</strong> has been booked for <strong>{{ persons }}</strong> person(s).</p>
+    </div>
+  </div>
+</div>

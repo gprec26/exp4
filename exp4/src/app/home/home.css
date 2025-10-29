@@ -1,0 +1,26 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  background: url('https://www.financialexpress.com/wp-content/uploads/2024/09/Top-10-high-paying-jobs.jpg?w=440')
+              center / contain no-repeat;
+}
+
+.card {
+  background: rgba(132, 0, 255, 0.8);
+  padding: 40px;
+  border-radius: 20px;
+  color: yellow;
+  width: 600px;
+}
+.card h2 {
+  font-size: 36px;
+}
+.card button {
+  font-size: 18px;
+  margin: 10px;
+  padding: 12px 24px;
+}
